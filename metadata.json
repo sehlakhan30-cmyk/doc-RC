@@ -1,0 +1,6 @@
+{
+  "name": "Doc2Image Converter",
+  "description": "A modern, high-quality document-to-image conversion tool supporting PDF and Word files with ZIP export and HD previews.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
